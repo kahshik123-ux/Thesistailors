@@ -2555,23 +2555,24 @@ footer {
 }
 /* Professional book-inspired theme */
 :root {
-    --primary: #183b63;
-    --secondary: #607f9f;
-    --accent: #347db7;
-    --light: #f5f8fc;
-    --dark: #102840;
-    --success: #3f7899;
-    --shadow: 0 8px 24px rgba(25, 55, 85, 0.07);
-    --gradient: linear-gradient(135deg, #183b63 0%, #102840 100%);
-    --primary-blue: #2c6fa8;
-    --accent-teal: #347db7;
-    --phone-color: #3f7899;
-    --light-bg: #eaf1f8;
-    --primary-dark: #102840;
-    --text-dark: #29394a;
-    --text-light: #5b6c7e;
-    --ui-border: rgba(24, 59, 99, 0.13);
-    --ui-soft-shadow: 0 16px 40px rgba(25, 55, 85, 0.08);
+    --primary: #153553;
+    --secondary: #6386a8;
+    --accent: #c2a36b;
+    --light: #0b1b2d;
+    --dark: #071321;
+    --success: #3f8a91;
+    --shadow: 0 8px 24px rgba(0, 0, 0, 0.24);
+    --gradient: linear-gradient(135deg, #153553 0%, #071321 100%);
+    --primary-blue: #7fb3df;
+    --accent-teal: #64b8b2;
+    --phone-color: #347e8a;
+    --light-bg: #10243a;
+    --primary-dark: #071321;
+    --text-dark: #e8eff7;
+    --text-light: #b2c1d1;
+    --heading-color: #edf3fa;
+    --ui-border: rgba(164, 190, 216, 0.15);
+    --ui-soft-shadow: 0 16px 40px rgba(0, 0, 0, 0.24);
 }
 
 body {
@@ -2585,24 +2586,28 @@ h3,
 h4,
 h5,
 .modal-header h3 {
-    color: var(--primary);
+    color: var(--heading-color);
     font-family: 'Playfair Display', Georgia, serif;
 }
 
 ::selection {
-    background: rgba(52, 125, 183, 0.2);
-    color: var(--primary);
+    background: rgba(194, 163, 107, 0.35);
+    color: var(--heading-color);
 }
 
 a:focus-visible,
 button:focus-visible,
 .learn-more:focus-visible {
-    outline-color: rgba(52, 125, 183, 0.55);
+    outline-color: rgba(194, 163, 107, 0.7);
 }
 
 header {
-    background: rgba(245, 248, 252, 0.96);
+    background: rgba(9, 25, 42, 0.97);
     border-bottom-color: var(--ui-border);
+}
+
+.logo-img {
+    filter: brightness(0) invert(1);
 }
 
 .nav-links li a {
@@ -2610,35 +2615,52 @@ header {
 }
 
 .nav-links li a:hover {
-    background: rgba(52, 125, 183, 0.08);
-    color: var(--primary);
+    background: rgba(194, 163, 107, 0.12);
+    color: var(--heading-color);
 }
 
 .hero-section {
     background:
-        radial-gradient(circle at 15% 15%, rgba(52, 125, 183, 0.13), transparent 28%),
-        radial-gradient(circle at 85% 80%, rgba(96, 127, 159, 0.11), transparent 30%),
-        linear-gradient(135deg, #f7fafd 0%, #eaf1f8 100%);
+        radial-gradient(circle at 15% 15%, rgba(56, 111, 160, 0.28), transparent 28%),
+        radial-gradient(circle at 85% 80%, rgba(194, 163, 107, 0.12), transparent 30%),
+        linear-gradient(135deg, #0d2034 0%, #132d47 100%);
 }
 
 .hero-text p {
     color: var(--text-light);
 }
 
+.hero-text h1 {
+    color: var(--heading-color);
+}
+
+.hero-cta {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #10243a;
+}
+
+.hero-cta:hover {
+    background: #d3b77f;
+    border-color: #d3b77f;
+    color: #10243a;
+}
+
 .highlight {
-    color: #2e6fa5;
+    color: #d3b77f;
 }
 
 .highlight::after {
-    background: rgba(52, 125, 183, 0.2);
+    background: rgba(194, 163, 107, 0.22);
 }
 
 .hero-image::before {
-    background: linear-gradient(135deg, rgba(52, 125, 183, 0.16), rgba(96, 127, 159, 0.12));
+    background: linear-gradient(135deg, rgba(74, 133, 186, 0.3), rgba(194, 163, 107, 0.16));
 }
 
 .publisher-logo-carousel {
-    background: rgba(252, 253, 255, 0.97);
+    background: #10243a;
+    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.24);
 }
 
 .section,
@@ -2647,11 +2669,11 @@ header {
 }
 
 #about {
-    background: linear-gradient(135deg, #f5f8fc 0%, #eaf1f8 100%);
+    background: linear-gradient(135deg, #10243a 0%, #142d46 100%);
 }
 
 .section-title h2 {
-    color: var(--primary);
+    color: var(--heading-color);
 }
 
 .section-title p,
@@ -2666,54 +2688,81 @@ header {
 .feature-item,
 .book-card,
 .contact-item {
-    background: #fcfdff;
+    background: #142b42;
 }
 
 .service-icon {
     background:
-        radial-gradient(circle at 50% 20%, rgba(52, 125, 183, 0.12), transparent 40%),
-        linear-gradient(135deg, #f7fafd 0%, #eaf1f8 100%);
+        radial-gradient(circle at 50% 20%, rgba(194, 163, 107, 0.12), transparent 40%),
+        linear-gradient(135deg, #193752 0%, #142b42 100%);
+    color: #d3b77f;
 }
 
 .service-card:hover {
-    border-color: rgba(52, 125, 183, 0.35);
+    border-color: rgba(194, 163, 107, 0.45);
 }
 
 .feature-icon {
-    background: linear-gradient(135deg, rgba(52, 125, 183, 0.16), rgba(96, 127, 159, 0.12));
+    background: linear-gradient(135deg, rgba(74, 133, 186, 0.25), rgba(100, 184, 178, 0.16));
 }
 
 .book-preview {
-    background: #eaf1f8;
+    background: #10243a;
 }
 
 .process-step:hover {
-    background: rgba(252, 253, 255, 0.82);
+    background: rgba(91, 128, 164, 0.15);
 }
 
 .step-icon {
-    background: linear-gradient(145deg, #fcfdff 0%, #eaf1f8 100%);
+    background: linear-gradient(145deg, #193752 0%, #10243a 100%);
 }
 
 .contact {
     background:
-        radial-gradient(circle at 15% 20%, rgba(52, 125, 183, 0.17), transparent 25%),
-        linear-gradient(135deg, var(--primary) 0%, var(--dark) 100%);
+        radial-gradient(circle at 15% 20%, rgba(74, 133, 186, 0.2), transparent 25%),
+        linear-gradient(135deg, #102b46 0%, #071321 100%);
 }
 
 footer {
     background:
-        radial-gradient(circle at 20% 0%, rgba(52, 125, 183, 0.12), transparent 26%),
+        radial-gradient(circle at 20% 0%, rgba(74, 133, 186, 0.14), transparent 26%),
         var(--dark);
+}
+
+.about-highlight h3,
+.contact-details h3 {
+    color: var(--heading-color);
+}
+
+.contact-item {
+    background: #142b42;
+}
+
+.contact-details p,
+.contact-details a {
+    color: var(--text-dark);
+}
+
+.modal {
+    background: rgba(3, 10, 18, 0.82);
+}
+
+.modal-content {
+    background: #142b42;
+}
+
+.modal-body {
+    color: var(--text-dark);
 }
 
 @media (max-width: 768px) {
     .nav-links {
-        background: var(--primary);
+        background: #0b1b2d;
     }
 
     .nav-links li a {
-        color: #fcfdff;
+        color: var(--heading-color);
     }
 }
 
@@ -2722,8 +2771,8 @@ footer {
     --ui-radius-sm: 6px;
     --ui-radius-md: 14px;
     --ui-radius-lg: 20px;
-    --ui-border: rgba(24, 59, 99, 0.14);
-    --ui-soft-shadow: 0 12px 32px rgba(25, 55, 85, 0.07);
+    --ui-border: rgba(164, 190, 216, 0.15);
+    --ui-soft-shadow: 0 12px 32px rgba(0, 0, 0, 0.24);
 }
 
 html {
@@ -2743,7 +2792,7 @@ h5 {
 }
 
 header {
-    box-shadow: 0 4px 18px rgba(25, 55, 85, 0.045);
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.24);
 }
 
 .nav-links li a {
@@ -2755,7 +2804,7 @@ header {
 }
 
 .hero-section {
-    border-bottom: 1px solid rgba(24, 59, 99, 0.08);
+    border-bottom: 1px solid rgba(164, 190, 216, 0.1);
 }
 
 .hero-text h1 {
@@ -2776,13 +2825,13 @@ header {
 .book-pdf-link:hover,
 .primary-btn:hover,
 .phone-btn:hover {
-    box-shadow: 0 10px 24px rgba(24, 59, 99, 0.22);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.32);
 }
 
 #about::before {
     background:
-        radial-gradient(circle at 20% 30%, rgba(52, 125, 183, 0.055) 0%, transparent 30%),
-        radial-gradient(circle at 80% 70%, rgba(96, 127, 159, 0.055) 0%, transparent 30%);
+        radial-gradient(circle at 20% 30%, rgba(74, 133, 186, 0.1) 0%, transparent 30%),
+        radial-gradient(circle at 80% 70%, rgba(194, 163, 107, 0.06) 0%, transparent 30%);
 }
 
 .section-title {
@@ -2801,12 +2850,12 @@ header {
 
 #services,
 #process {
-    background-color: #fcfdff;
+    background-color: #0d2034;
 }
 
 #books,
 #why-us {
-    background-color: #eaf1f8;
+    background-color: #10243a;
 }
 
 .service-card,
@@ -2821,8 +2870,8 @@ header {
 .feature-item:hover,
 .book-card:hover,
 .contact-item:hover {
-    border-color: rgba(52, 125, 183, 0.3);
-    box-shadow: 0 18px 36px rgba(25, 55, 85, 0.12);
+    border-color: rgba(194, 163, 107, 0.38);
+    box-shadow: 0 18px 36px rgba(0, 0, 0, 0.34);
 }
 
 .service-icon {
@@ -2830,7 +2879,7 @@ header {
 }
 
 .learn-more {
-    color: #2e6fa5;
+    color: #d3b77f;
     font-weight: 600;
 }
 
@@ -2847,8 +2896,8 @@ header {
 }
 
 .book-card-content a:not(.book-pdf-link) {
-    color: #2c6fa8;
-    text-decoration-color: rgba(44, 111, 168, 0.35);
+    color: #8fc0e8;
+    text-decoration-color: rgba(143, 192, 232, 0.45);
     text-underline-offset: 3px;
 }
 
@@ -2861,7 +2910,7 @@ header {
 }
 
 .step-icon {
-    border-color: rgba(52, 125, 183, 0.6);
+    border-color: rgba(194, 163, 107, 0.7);
 }
 
 .contact-item {
@@ -2875,11 +2924,11 @@ header {
 .floating-call {
     border-radius: 12px;
     background: var(--phone-color);
-    box-shadow: 0 8px 20px rgba(25, 55, 85, 0.25);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
 }
 
 .floating-call:hover {
-    background: #315f7d;
+    background: #286773;
 }
 
 .modal-content {
@@ -2892,7 +2941,7 @@ header {
 
 @media (max-width: 768px) {
     .nav-links {
-        border-top: 1px solid rgba(252, 253, 255, 0.14);
+        border-top: 1px solid rgba(164, 190, 216, 0.16);
     }
 
     .hero-section {
